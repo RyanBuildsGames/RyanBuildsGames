@@ -1,16 +1,32 @@
-## Hi there 👋
+# 🎮 Ryan Appenheimer
 
-<!--
-**RyanBuildsGames/RyanBuildsGames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building SkillScape, a RuneScape-inspired mobile RPG.
 
-Here are some ideas to get you started:
+## Current Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### SkillScape
+A RPG focused on progression, skills, quests, regions, bosses, and long-term character growth.
+
+## Tech Stack
+
+- React Native
+- Expo
+- JavaScript
+- GitHub
+- ComfyUI
+- FLUX
+- AI-Assisted Development
+
+## Current Goals
+
+- Finish SkillScape MVP
+- Create professional game art pipeline
+- Publish to Google Play
+- Learn professional game development
+
+## Currently Learning
+
+- Mobile App Development
+- Game Design
+- AI Art Workflows
+- Git & GitHub
